@@ -1,0 +1,56 @@
+:root {
+  --primary: #2563eb;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --bg-light: #f8fafc;
+  --bg-dark: #0f172a;
+  --text-dark: #0f172a;
+  --text-light: #f8fafc;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+body.dark {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+}
+
+body.dark .card {
+  background-color: #020617;
+  color: var(--text-light);
+}
+
+body.dark .table {
+  color: var(--text-light);
+}
+
+body.dark .table-light {
+  background-color: #020617;
+}
+
+body.dark .navbar,
+body.dark .bg-dark {
+  background-color: #020617 !important;
+}
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -220px;
+    height: 100%;
+    z-index: 999;
+    transition: left 0.3s ease;
+  }
+
+  .sidebar.open {
+    left: 0;
+  }
+}
